@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <NoWarn>$(NoWarn);CA1050;CA1716;CA1711;CA1036;CA1000;CA1305;CA1859</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../BuildingBlock.Functional/BuildingBlock.Functional.csproj" />
+  </ItemGroup>
+
+</Project>
