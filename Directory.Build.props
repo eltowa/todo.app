@@ -8,6 +8,6 @@
     <AnalysisMode>Recommended</AnalysisMode>
     <TreatWarningsAsErrors Condition="'$(Configuration)' == 'Release'">true</TreatWarningsAsErrors>
     <RestoreLockedMode>false</RestoreLockedMode>
-    <NoWarn>NU1902;NU1903;CA1852</NoWarn>
+    <NoWarn>NU1902;NU1903;CA1852;CS1591;</NoWarn>
   </PropertyGroup>
 </Project>

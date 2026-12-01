@@ -1,0 +1,11 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- Functional API names intentionally use domain terms (Error, OrElse, Then, ...) -->
+    <NoWarn>$(NoWarn);CA1000;CA1068;CA1711;CA1716;CA2201</NoWarn>
+  </PropertyGroup>
+
+</Project>

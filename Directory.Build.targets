@@ -5,7 +5,7 @@
        Enables deterministic builds and source linking when publishing packages.
        ======================================================================== -->
   <PropertyGroup>
-    <RepositoryUrl>https://github.com/eltowa/el.todo.app</RepositoryUrl>
+    <RepositoryUrl>https://github.com/eltowa/todo.app</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <DeterministicSourcePaths>true</DeterministicSourcePaths>
     <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>

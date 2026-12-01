@@ -1,2 +1,29 @@
 <Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/BuildingBlock/" />
+  <Folder Name="/src/BuildingBlock/Foundation/">
+    <Project Path="src/BuildingBlock/Foundation/BuildingBlock.Functional/BuildingBlock.Functional.csproj" />
+  </Folder>
+  <Folder Name="/src/Host/">
+    <Project Path="src/Host/Api/Api.csproj" />
+    <Project Path="src/Host/AppHost/AppHost.csproj" />
+    <Project Path="src/Host/ServiceDefaults/ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/Architecture/">
+    <Project Path="tests/Architecture/Testing.Architecture/Testing.Architecture.csproj" />
+  </Folder>
+  <Folder Name="/tests/Functional/">
+    <Project Path="tests/Functional/Testing.Functional/Testing.Functional.csproj" />
+  </Folder>
+  <Folder Name="/tests/Integration/">
+    <Project Path="tests/Integration/Testing.Integration/Testing.Integration.csproj" />
+  </Folder>
+  <Folder Name="/tests/Unit/">
+    <Project Path="tests/Unit/Testing.Unit/Testing.Unit.csproj" />
+  </Folder>
+  <Folder Name="/tests/Unit/BuildingBlock/" />
+  <Folder Name="/tests/Unit/BuildingBlock/Foundation/">
+    <Project Path="tests/Unit/BuildingBlock/Foundation/BuildingBlock.Functional.Unit.Test/BuildingBlock.Functional.Unit.Test.csproj" />
+  </Folder>
 </Solution>
