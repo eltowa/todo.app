@@ -164,6 +164,9 @@
       "buildingblock.functional": {
         "type": "Project"
       },
+      "testing.unit": {
+        "type": "Project"
+      },
       "xunit.v3.extensibility.core": {
         "type": "CentralTransitive",
         "requested": "[4.0.3, )",

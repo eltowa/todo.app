@@ -19,6 +19,7 @@
 
   <ItemGroup>
     <ProjectReference Include="../../../../../src/BuildingBlock/Foundation/BuildingBlock.Functional/BuildingBlock.Functional.csproj" />
+    <ProjectReference Include="../../../Testing.Unit/Testing.Unit.csproj" />
   </ItemGroup>
 
   <ItemGroup>

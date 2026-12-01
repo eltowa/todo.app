@@ -3,6 +3,7 @@
   <Folder Name="/src/BuildingBlock/" />
   <Folder Name="/src/BuildingBlock/Foundation/">
     <Project Path="src/BuildingBlock/Foundation/BuildingBlock.Functional/BuildingBlock.Functional.csproj" />
+    <Project Path="src/BuildingBlock/Foundation/BuildingBlock.Contracts/BuildingBlock.Contracts.csproj" />
   </Folder>
   <Folder Name="/src/Host/">
     <Project Path="src/Host/Api/Api.csproj" />
@@ -25,5 +26,6 @@
   <Folder Name="/tests/Unit/BuildingBlock/" />
   <Folder Name="/tests/Unit/BuildingBlock/Foundation/">
     <Project Path="tests/Unit/BuildingBlock/Foundation/BuildingBlock.Functional.Unit.Test/BuildingBlock.Functional.Unit.Test.csproj" />
+    <Project Path="tests/Unit/BuildingBlock/Foundation/BuildingBlock.Contracts.Unit.Test/BuildingBlock.Contracts.Unit.Test.csproj" />
   </Folder>
 </Solution>
