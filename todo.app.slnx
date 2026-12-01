@@ -5,6 +5,8 @@
     <Project Path="src/BuildingBlock/Foundation/BuildingBlock.Functional/BuildingBlock.Functional.csproj" />
     <Project Path="src/BuildingBlock/Foundation/BuildingBlock.Clock/BuildingBlock.Clock.csproj" />
     <Project Path="src/BuildingBlock/Foundation/BuildingBlock.Contracts/BuildingBlock.Contracts.csproj" />
+    <Project Path="src/BuildingBlock/Foundation/BuildingBlock.Domain/BuildingBlock.Domain.csproj" />
+    <Project Path="src/BuildingBlock/Foundation/BuildingBlock.Querying/BuildingBlock.Querying.csproj" />
   </Folder>
   <Folder Name="/src/Host/">
     <Project Path="src/Host/Api/Api.csproj" />
@@ -29,5 +31,7 @@
     <Project Path="tests/Unit/BuildingBlock/Foundation/BuildingBlock.Functional.Unit.Test/BuildingBlock.Functional.Unit.Test.csproj" />
     <Project Path="tests/Unit/BuildingBlock/Foundation/BuildingBlock.Clock.Unit.Test/BuildingBlock.Clock.Unit.Test.csproj" />
     <Project Path="tests/Unit/BuildingBlock/Foundation/BuildingBlock.Contracts.Unit.Test/BuildingBlock.Contracts.Unit.Test.csproj" />
+    <Project Path="tests/Unit/BuildingBlock/Foundation/BuildingBlock.Domain.Unit.Test/BuildingBlock.Domain.Unit.Test.csproj" />
+    <Project Path="tests/Unit/BuildingBlock/Foundation/BuildingBlock.Querying.Unit.Test/BuildingBlock.Querying.Unit.Test.csproj" />
   </Folder>
 </Solution>
